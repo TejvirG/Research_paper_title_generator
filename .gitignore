@@ -1,0 +1,15 @@
+.ipynb_checkpoints
+_*/
+data
+
+# HubAPI deployment
+abstract2title/ 
+
+# Node.js and frontend generated files
+node_modules/
+.next/
+build/
+
+# Python generated files
+__pycache__/
+*.py[cod]
